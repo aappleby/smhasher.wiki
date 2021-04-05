@@ -11,7 +11,7 @@ Well, there are two essential properties a hash function should have -
 
 - No matter what type of keys are used, a hash table built using the hash function should have its keys distributed randomly between the table cells.
 
-The fist criteria isn't that hard to measure if the problem is trimmed down to "keys differing in less than N bits" - that makes the problem space pretty easy to search, and we have a straightforward definition of how likely collisions due to random chance are (hooray birthay paradox).
+The first criteria isn't that hard to measure if the problem is trimmed down to "keys differing in less than N bits" - that makes the problem space pretty easy to search, and we have a straightforward definition of how likely collisions due to random chance are (hooray birthay paradox).
 
 The second critera is quite fuzzy though - I can't possibly check all possible sets of all possible keys, and even if I could there's no clear line between "distributed randomly" and "distributed randomly _enough_".
 
